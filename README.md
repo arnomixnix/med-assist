@@ -99,4 +99,4 @@ This helped me better understand how retrieval-based AI applications are structu
 
 ## Author
 
-Chaitanya Naga Eeda
+Ardonia Noe Santos Villanueva
