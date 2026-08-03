@@ -2,6 +2,8 @@
 
 ## Overview
 
+Hello
+
 The MedAssist AI is a full-stack healthcare document assistant that helps users upload healthcare PDF documents and ask questions based on the uploaded content.
 
 I built this project to practice how AI-style document search systems work in real applications. The system extracts text from healthcare PDFs, breaks the content into smaller chunks, indexes the text, and retrieves the most relevant section when a user asks a question.
