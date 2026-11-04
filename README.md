@@ -98,7 +98,3 @@ This helped me better understand how retrieval-based AI applications are structu
 - Add persistent database storage
 - Deploy frontend and backend online
 - Add role-based access for healthcare teams
-
-## Author
-
-Ardonia Noe Santos Villanueva
